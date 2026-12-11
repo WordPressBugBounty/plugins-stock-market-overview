@@ -4,7 +4,7 @@
 	Plugin URI: http://www.stockdio.com
 	Description: At-a-glance display of stock market, with categories for Equities, Indices, Commodities and Currencies. Supports over 65 world exchanges.
 	Author: Stockdio
-	Version: 1.6.22
+	Version: 1.6.23
 	Author URI: http://www.stockdio.com
 */
 //set up the admin area options page
@@ -1481,6 +1481,9 @@ function stockdio_market_overview_func( $atts ) {
 
 	//assign settings values to $stockdio_market_overview_options
   	$stockdio_market_overview_options = get_option( 'stockdio_market_overview_options' );
+  	if (!is_array($stockdio_market_overview_options)) {
+  	    $stockdio_market_overview_options = array();
+  	}
 	
 	 $api_key = '';
 	if (isset($stockdio_market_overview_options['api_key']))

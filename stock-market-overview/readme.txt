@@ -3,8 +3,8 @@ Contributors: stockdio
 Tags: stocks, ticker, graph, finance, chart
 License: See www.stockdio.com/wordpress for details
 Requires at least: 3.1
-Tested up to: 7.04
-Stable tag: 1.6.22
+Tested up to: 7.2
+Stable tag: 1.6.23
 At-a-glance display of stock market, with categories for Equities, Indices, Commodities and Currencies. Supports over 65 world exchanges.
 
 == Description ==
